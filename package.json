@@ -1,6 +1,6 @@
 {
   "name": "@aoshizuku/pi-autotitle",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": false,
   "type": "module",
   "description": "Automatic session titles for pi: tool-first with text mode",
